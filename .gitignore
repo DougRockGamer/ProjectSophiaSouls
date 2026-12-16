@@ -1,0 +1,22 @@
+﻿# Pastas geradas automaticamente pela Unreal Engine e IDEs
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+
+# Arquivos de solucao e compilacao gerados
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+
+# Logs e crash reports
+*.log
+*.dmp
